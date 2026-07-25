@@ -419,6 +419,7 @@ PRODUCT_PACKAGES += \
     libxml2 \
     librilutils \
     librmnetctl \
+    libsec-ril \
     secril_config_svc \
     libjsoncpp.vendor
 

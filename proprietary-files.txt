@@ -771,7 +771,7 @@ vendor/lib64/libremosaiclib.so
 vendor/lib64/librpmb.so
 vendor/lib64/libscaler_hw.unifunc.so
 vendor/lib64/libsdsprpc.so;DISABLE_CHECKELF
-vendor/lib64/libsec-ril.so
+vendor/lib64/libsec-ril.so:vendor/lib64/libsec-ril-impl.so;FIX_SONAME|
 vendor/lib64/libsecaudiocoreutils.so
 vendor/lib64/libsecril-client.so
 vendor/lib64/libsecureui.so
