@@ -42,3 +42,14 @@ set_prop(hal_power_default, vendor_power_prop)
 # For lcd_onoff node
 allow hal_power_default { sysfs_sensors vendor_sysfs_sensors }:dir search;
 allow hal_power_default sysfs_sensors:file { open write };
+
+allow hal_power_default sysfs_touchscreen_writable:dir search;
+allow hal_power_default sysfs_battery:dir search;
+allow hal_power_default sysfs_battery:lnk_file read;
+allow hal_power_default vendor_pps_socket:sock_file write;
+dontaudit hal_power_default hal_thermal_service:service_manager find;
+dontaudit hal_power_default self:capability dac_override;
+
+# libperfmgr toggles the light sensor LCD state node
+allow hal_power_default sysfs_sensors:file { getattr open write };
+
