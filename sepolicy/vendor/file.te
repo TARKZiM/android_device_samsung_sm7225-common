@@ -6,6 +6,8 @@ type convergence_data_file, file_type, data_file_type;
 
 # Display
 type sysfs_display, fs_type, sysfs_type;
+type vendor_sysfs_display, fs_type, sysfs_type;
+type vendor_sysfs_mdnie, fs_type, sysfs_type;
 
 # Data
 type biometrics_vendor_data_file, file_type, data_file_type;

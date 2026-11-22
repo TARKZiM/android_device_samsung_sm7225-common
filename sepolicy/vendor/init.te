@@ -36,6 +36,7 @@ allow init sysfs_sec_touchscreen:dir r_dir_perms;
 allow init sysfs_sec_touchscreen:file rw_file_perms;
 allow init sysfs_touchscreen_writable:dir r_dir_perms;
 allow init sysfs_touchscreen_writable:file rw_file_perms;
+allow init sysfs_lcd_writable:file { open write };
 
 dontaudit init vndbinder_device:chr_file { open read write map ioctl };
 allow init vbmeta_block_device:lnk_file relabelto;
