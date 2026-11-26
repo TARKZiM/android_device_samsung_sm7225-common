@@ -607,16 +607,12 @@
         <item>85</item>
         <item>108</item>
         <item>119</item>
-        <item>119</item>
-        <item>119</item>
-        <item>123</item>
         <item>123</item>
         <item>126</item>
         <item>134</item>
         <item>152</item>
         <item>183</item>
         <item>249</item>
-        <item>420</item>
         <item>420</item>
         <item>440</item>
         <item>460</item>
@@ -626,7 +622,7 @@
         <item>540</item>
         <item>560</item>
         <item>580</item>
-        <item>600</item>
+        <item>590</item>
         <item>600</item>
     </integer-array>
 
@@ -637,6 +633,7 @@
          brightness modes but only the maximum brightness value obtainable in a sustainable manner.
          This array should be equal in size to config_screenBrightnessBacklight -->
     <array name="config_screenBrightnessNits">
+        <item>0</item>
         <item>2</item>
         <item>3.23062</item>
         <item>4.87144</item>
