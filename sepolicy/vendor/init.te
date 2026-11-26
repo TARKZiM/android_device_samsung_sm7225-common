@@ -47,6 +47,7 @@ dontaudit init default_android_hwservice:hwservice_manager { add find };
 
 # vendor HAL binaries executed by init
 allow init vendor_file:file execute;
+allow init sysfs:file setattr;
 dontaudit vendor_init default_prop:property_service set;
 dontaudit vendor_init tmpfs:dir write;
 dontaudit vendor_init cache_file:dir search;
