@@ -1,4 +1,4 @@
-# Unpinned blobs from a42xqxx-user 12 SP1A.210812.016 A426BXXU8DXG2 release-keys
+# Unpinned blobs from a42xqxx-user 12 SP1A.210812.016 A426BXXU8DXJ3 release-keys
 
 # ACDB
 vendor/etc/acdbdata/adsp_avs_config.acdb
@@ -32,7 +32,6 @@ vendor/lib64/com.qualcomm.qti.ant@1.0.so
 
 # Audio
 vendor/lib/hw/audio.primary.lito.so
-vendor/lib/hw/vendor.qti.hardware.audiohalext@1.0-impl.so
 vendor/lib/lib_SamsungRec_07010.so
 vendor/lib/lib_SoundAlive_SRC384_ver320.so
 vendor/lib/lib_soundaliveresampler.so
@@ -45,12 +44,10 @@ vendor/lib/libsamsungVoipResampler.so
 vendor/lib/libsecaudioinfo.so
 vendor/lib/libsecnativefeature.so
 vendor/lib/vendor.qti.hardware.audiohalext@1.0.so
-vendor/lib64/hw/vendor.qti.hardware.audiohalext@1.0-impl.so
 vendor/lib64/libaudioconfigstore.so
 vendor/lib64/libfloatingfeature.so
 vendor/lib64/libsecaudioinfo.so
 vendor/lib64/libsecnativefeature.so
-vendor/lib64/vendor.qti.hardware.audiohalext@1.0.so
 
 # Audio (FX modules)
 vendor/lib/soundfx/libasphere.so
@@ -65,8 +62,6 @@ vendor/lib64/soundfx/libqcvirt.so
 vendor/lib64/soundfx/libshoebox.so
 
 # Bluetooth
-system_ext/lib64/libaptXHD_encoder.so
-system_ext/lib64/libaptX_encoder.so
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
 vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc
 vendor/lib/vendor.samsung.hardware.bluetooth@2.0.so
@@ -152,7 +147,6 @@ vendor/lib64/unihal_uniplugin@1.0.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|ca1f5520f940b5e8b7a66a25af11eb0daa76ec86
 
 # Camera
-vendor/lib/libc++_shared.so
 vendor/lib64/libc++_shared.so
 vendor/lib/libsavscmn.so
 vendor/lib64/libsavscmn.so
@@ -380,9 +374,6 @@ vendor/etc/charger_fstab.qti
 vendor/bin/ipacm-diag
 vendor/etc/init/ipacm-diag.rc
 
-# IPA firmware
-vendor/etc/init/ipa_fws.rc
-
 # Keymaster
 vendor/lib64/libkeymaster_helper.so
 vendor/lib64/libskeymaster4device.so
@@ -539,9 +530,6 @@ vendor/etc/init/init.time_daemon.rc
 vendor/lib/libtime_genoff.so
 vendor/lib64/libtime_genoff.so
 
-# Touch (HBTP)
-vendor/etc/hbtp/loader.cfg
-
 # Trusted UI
 vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti
 vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
@@ -554,6 +542,28 @@ vendor/bin/cnss-daemon
 # Wi-Fi firmware
 vendor/firmware/wlan/qca_cld/bdwlan.bin
 vendor/firmware/wlan/qca_cld/regdb.bin
+vendor/firmware/ipa_fws.b00
+vendor/firmware/ipa_fws.b01
+vendor/firmware/ipa_fws.b02
+vendor/firmware/ipa_fws.b03
+vendor/firmware/ipa_fws.b04
+vendor/firmware/ipa_fws.elf
+vendor/firmware/ipa_fws.mdt
+vendor/firmware/lagoon_ipa_fws.b00
+vendor/firmware/lagoon_ipa_fws.b01
+vendor/firmware/lagoon_ipa_fws.b02
+vendor/firmware/lagoon_ipa_fws.b03
+vendor/firmware/lagoon_ipa_fws.b04
+vendor/firmware/lagoon_ipa_fws.elf
+vendor/firmware/lagoon_ipa_fws.mdt
+
+# Wi-Fi firmware - from A4260ZHU6DXJ1
+vendor/firmware/ipa/a4260/ipa_fws.b01|b13a9f583ecd2b39b5fddb035fcbeba3c46d53b7
+vendor/firmware/ipa/a4260/ipa_fws.elf|d5b9f78da041318b3575951667da2d8aa9e3b4e3
+vendor/firmware/ipa/a4260/ipa_fws.mdt|23516e7fa4cba676a4d2344f955d750a84da252b
+vendor/firmware/ipa/a4260/lagoon_ipa_fws.b01|2346e1ad0e43da70bf30b83c618ec788b2301da8
+vendor/firmware/ipa/a4260/lagoon_ipa_fws.elf|6e3a4817769d7f468b726e7a9ed8bff906bb66d1
+vendor/firmware/ipa/a4260/lagoon_ipa_fws.mdt|4749897e97e0cdf11f2fe3031bf1da51e266b3cf
 
 # Miscellaneous
 vendor/app/CACertService/CACertService.apk
@@ -710,7 +720,6 @@ vendor/lib64/libface_landmark.arcsoft.so;DISABLE_CHECKELF
 vendor/lib64/libfocuspeaking.so
 vendor/lib64/libfocuspeaking_interface.so
 vendor/lib64/libformatConverter.unifunc.so;DISABLE_CHECKELF
-vendor/lib64/unihal_utils.so
 vendor/lib64/libgarden.so
 vendor/lib64/libgcs-calwrapper.so
 vendor/lib64/libgcs-ipc.so
